@@ -175,7 +175,7 @@ Student_Score_Prediction/
 ### Step 1: Clone the Repository
 
  bash
-git clone https://github.com/farjanafarook18-sys/Student_Score_Prediction
+git clone https://github.com/233021212-coder/Student_Score_Prediction
 cd Student_Score_Prediction
 
 
@@ -255,5 +255,6 @@ The training script:
 
 1. Kaggle. *Predicting Student Test Scores – Playground Series S6E1.* https://www.kaggle.com/competitions/playground-series-s6e1/data
 
-2. Alalawi, K., Athauda, R., & Chiong, R. (2023). Contextualizing the current state of research on the use of machine learning for student performance prediction: A systematic literature review. *Engineering Reports, 5*(12), e12699.#   S t u d e n t _ S c o r e _ P r e d i c t i o n  
+2. Alalawi, K., Athauda, R., & Chiong, R. (2023). Contextualizing the current state of research on the use of machine learning for student performance prediction: A systematic literature review. *Engineering Reports, 5*(12), e12699.#   S t u d e n t _ S c o r e _ P r e d i c t i o n 
+ 
  
